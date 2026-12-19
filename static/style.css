@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;background:#090d18;color:#fff;font-family:Arial,sans-serif}
+header{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#121a2c}
+h1{font-size:17px;margin:0}
+#status{font-size:12px;color:#ffbd58}
+main{padding:24px 12px;text-align:center}
+.phone{max-width:340px;margin:auto;padding:12px;background:#171c29;border:2px solid #39445b;border-radius:30px}
+.phone-top{display:flex;justify-content:space-between;padding:10px;font-size:12px}
+.screen{height:490px;border-radius:18px;padding:22px 15px;background:linear-gradient(145deg,#152d51,#372450);position:relative;overflow:hidden}
+.clock{font-size:48px;margin-top:30px}
+.screen h2{margin-bottom:5px}
+.screen p{color:#c5cbe0}
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 10px;margin-top:55px}
+.apps div{font-size:28px}
+.apps small{display:block;font-size:11px;margin-top:8px}
+.connection{position:absolute;bottom:20px;left:0;right:0;font-size:12px;color:#ffcf8b}
+button{width:100%;padding:15px;margin-top:12px;border:0;border-radius:12px;background:#477bff;color:white;font-weight:bold;cursor:pointer}
+.note{color:#a8b3ca;font-size:13px;max-width:350px;margin:20px auto}
